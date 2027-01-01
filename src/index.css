@@ -1,0 +1,227 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 239 84% 67%;
+    --primary-hover: 239 84% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 226 100% 97%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 215 25% 84%;
+    --muted-foreground: 215 20% 35%;
+
+    --accent: 226 100% 97%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 239 84% 67%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 20% 35%;
+    --sidebar-primary: 239 84% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 226 100% 97%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 239 84% 67%;
+
+    /* ByteLink Custom Tokens */
+    --surface: 210 40% 98%;
+    --surface-elevated: 0 0% 100%;
+    --text-primary: 222 47% 11%;
+    --text-secondary: 215 20% 35%;
+    --brand-soft: 226 100% 97%;
+    --success: 142 76% 36%;
+    --success-soft: 142 76% 95%;
+    --warning: 38 92% 50%;
+    --warning-soft: 38 92% 95%;
+    --info: 199 89% 48%;
+    --info-soft: 199 89% 95%;
+  }
+
+  .dark {
+    --background: 222 47% 2%;
+    --foreground: 210 40% 90%;
+
+    --card: 222 47% 4%;
+    --card-foreground: 210 40% 90%;
+
+    --popover: 222 47% 4%;
+    --popover-foreground: 210 40% 90%;
+
+    --primary: 239 84% 67%;
+    --primary-hover: 239 84% 74%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 33% 12%;
+    --secondary-foreground: 210 40% 90%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 33% 12%;
+    --accent-foreground: 210 40% 90%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 239 84% 67%;
+
+    --sidebar-background: 222 47% 4%;
+    --sidebar-foreground: 215 20% 65%;
+    --sidebar-primary: 239 84% 67%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 217 33% 12%;
+    --sidebar-accent-foreground: 210 40% 90%;
+    --sidebar-border: 217 33% 17%;
+    --sidebar-ring: 239 84% 67%;
+
+    /* ByteLink Custom Tokens - Dark */
+    --surface: 222 47% 2%;
+    --surface-elevated: 222 47% 6%;
+    --text-primary: 210 40% 90%;
+    --text-secondary: 215 20% 65%;
+    --brand-soft: 239 84% 15%;
+    --success: 142 76% 46%;
+    --success-soft: 142 40% 15%;
+    --warning: 38 92% 50%;
+    --warning-soft: 38 40% 15%;
+    --info: 199 89% 48%;
+    --info-soft: 199 40% 15%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight text-text-primary;
+  }
+
+  h1 {
+    @apply text-[32px] leading-tight;
+  }
+
+  h2 {
+    @apply text-[20px];
+  }
+
+  h3 {
+    @apply text-[16px];
+  }
+
+  p {
+    @apply text-[14px] text-text-secondary;
+  }
+
+  small {
+    @apply text-[12px] text-muted-foreground;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.2s ease-out forwards;
+  }
+
+  .animate-slide-in {
+    animation: slideIn 0.25s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.15s ease-out forwards;
+  }
+
+  .card-hover {
+    @apply transition-all duration-200 ease-out;
+  }
+
+  .card-hover:hover {
+    @apply -translate-y-0.5 shadow-md;
+  }
+
+  .btn-hover {
+    @apply transition-all duration-150 ease-out;
+  }
+
+  .btn-hover:hover {
+    @apply -translate-y-px;
+  }
+
+  .timeline-dot {
+    @apply relative before:absolute before:inset-0 before:rounded-full before:bg-primary/20 before:animate-ping before:animation-delay-500;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes progressFill {
+  from {
+    width: 0%;
+  }
+}
+
+.progress-animate {
+  animation: progressFill 0.8s ease-out forwards;
+}
