@@ -3,7 +3,11 @@
 </p>
 
 <h3 align="center">Hackathons are more fun with a team. ByteLink helps students find one, and remember what they learned.</h3>
-<!-- live -->
+
+<h2 align="center"><a href="https://bytelink-mu.vercel.app">Try it now: bytelink-mu.vercel.app</a></h2>
+
+<p align="center">Free, no account, nothing to install.</p>
+
 <p align="center">
   <a href="#play-pick-your-team">Pick your team</a> &nbsp;·&nbsp;
   <a href="#what-you-can-do">What you can do</a> &nbsp;·&nbsp;
@@ -78,7 +82,7 @@ They ask twelve students before lunch. Your idea was wrong. Your second idea is 
 
 ## Run it
 
-To run your own copy, you need [Node.js](https://nodejs.org) 20 or newer.
+You only need the [website](https://bytelink-mu.vercel.app) to use ByteLink. To run your own copy, you need [Node.js](https://nodejs.org) 20 or newer.
 
 **1. Download it.** On this page click the green **Code** button, then **Download ZIP**. Unzip it.
 
@@ -119,7 +123,7 @@ npm run dev
 
 React, TypeScript, Vite and Tailwind, started in [Lovable](https://lovable.dev). There's no backend: [`src/stores/mockDataStore.ts`](src/stores/mockDataStore.ts) holds the sample data and saves changes in the browser. To make it real, replace that file and [`MockAuthContext.tsx`](src/contexts/MockAuthContext.tsx).
 
-`npm run build` makes the website. `npm test` runs the tests, and needs Node.js 24 or newer.
+`npm run build` makes the website. Every push to `main` updates the live site. `npm test` runs the tests, and needs Node.js 24 or newer.
 </details>
 
 <p align="center"><b>Team Morior Invictus</b></p>
